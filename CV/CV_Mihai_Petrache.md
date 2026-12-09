@@ -13,6 +13,7 @@
 * **Web:** HTML, CSS, JavaScript
 * **Operating systems:** Windows, Linux
 * **Tools:** Git, GitHub, VS Code, Visual Studio
+* **Version Control:** Version Control with Git & GitHub (branches, pull requests, merging)
 * **Concepts:** Data structures and algorithms, Object-oriented programming
 
 ## Experience
